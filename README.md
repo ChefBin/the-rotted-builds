@@ -1,3 +1,5 @@
+![The Rotted: a blood stain under a street lamp on a dark city street](cover.png)
+
 # The Rotted: test builds
 
 Free test builds of a top-down zombie shooter. Early and unfinished. All rights reserved: please link here instead of re-uploading the files.
