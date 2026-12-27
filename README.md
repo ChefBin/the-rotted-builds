@@ -1,6 +1,6 @@
-![The Rotted: a blood stain under a street lamp on a dark city street](cover.png)
+![Rot: a blood stain under a street lamp on a dark city street](cover.png)
 
-# The Rotted: test builds
+# Rot: test builds
 
 Free test builds of a top-down zombie shooter. Early and unfinished. All rights reserved: please link here instead of re-uploading the files.
 
@@ -8,12 +8,12 @@ Free test builds of a top-down zombie shooter. Early and unfinished. All rights 
 
 ## Windows
 1. Download the `-windows.zip`, right-click it and choose Extract All.
-2. Double-click `TheRotted.exe`.
+2. Double-click `Rot.exe`.
 3. Windows may warn about an unknown publisher, because these test builds are not signed. If you downloaded it from this page: More info, then Run anyway.
 
 ## Linux
 1. Unpack the `.tar.gz`.
-2. Double-click `TheRotted.x86_64`, or run `./TheRotted.x86_64` in a terminal.
+2. Double-click `Rot.x86_64`, or run `./Rot.x86_64` in a terminal.
 3. If it won't start: right-click it, Properties, allow running as a program.
 
 Needs a 64-bit PC and a graphics card with Vulkan.
