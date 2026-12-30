@@ -8,11 +8,11 @@ Free test builds of a top-down zombie shooter. Early and unfinished. All rights 
 
 ## Windows
 1. Download the `-windows.zip`, right-click it and choose Extract All.
-2. Double-click `Rot.exe`.
+2. Double-click `Rot.exe`. Keep it in its folder, next to the other files.
 3. Windows may warn about an unknown publisher, because these test builds are not signed. If you downloaded it from this page: More info, then Run anyway.
 
 ## Linux
-1. Unpack the `.tar.gz`.
+1. Unpack the `.tar.gz` and keep all the files together.
 2. Double-click `Rot.x86_64`, or run `./Rot.x86_64` in a terminal.
 3. If it won't start: right-click it, Properties, allow running as a program.
 
